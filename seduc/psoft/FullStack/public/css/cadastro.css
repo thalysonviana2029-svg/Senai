@@ -25,13 +25,6 @@ header {
     margin-bottom: 25px;
 }
 
-/* Organiza os campos do formulario em coluna. */
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
-}
-
 /* Padroniza os campos de texto e numericos. */
 input,
 textarea {
