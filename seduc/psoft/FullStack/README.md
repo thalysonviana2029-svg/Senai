@@ -24,4 +24,44 @@
 
 <img width="1519" height="637" alt="Captura de tela 2026-12-09 092703" src="https://github.com/user-attachments/assets/e15bd1c8-7a2c-47cc-813b-54fcf3b7cfa6" />
 
+<h1><strong>Códigos do Front-End:</strong></h1>
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Cadastro de Usuários</h1>
+            <p>Exemplo de FullStack de tela de cadastro de usuários</p>
+
+        </header>
+
+        <section class="cadastrar">
+            <label for="login">Login: </label>
+            <input type="text" id="login" maxlength="120">
+
+            <label for="senha">Senha: </label>
+            <input type="password" id="senha">
+
+            <div class="botoes">
+                    <button type="submit" id="btnCadastrar">Cadastrar Usuário</button>
+                    <button type="button" id="btnCancelar" class="secundario" hidden>Cancelar</button>
+            </div>
+
+            <div class="titulo-lista">
+                <h2>Usuários cadastrados</h2>
+                <button type="button" id="btnAtualizar" class="secundario">Atualizar lista</button>
+            </div>
+        </section>
+
+    </main>
+    
+</body>
+</html>
