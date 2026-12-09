@@ -1,8 +1,18 @@
 Imagens das Requisições:
 
-<img width="1406" height="748" alt="Captura de tela 2026-12-08 103615" src="https://github.com/user-attachments/assets/b2959ea0-adcb-4880-b0e4-9be013da1649" />
+<img width="1406" height="748" alt="Captura de tela 2026-12-08 103615" src="https://github.com/user-attachments/assets/d71664cf-1d1f-43c7-b4e1-eafcc2097124" />
 
+<img width="1427" height="805" alt="Captura de tela 2026-12-08 103703" src="https://github.com/user-attachments/assets/5ef17c4b-de2e-41b6-80a8-13709607cee0" />
 
+<img width="1433" height="787" alt="Captura de tela 2026-12-08 104120" src="https://github.com/user-attachments/assets/4a44b3f7-b03d-4139-8268-010b7bf47dd3" />
+
+<img width="1434" height="779" alt="Captura de tela 2026-12-08 104145" src="https://github.com/user-attachments/assets/4d99536d-411f-42c2-81af-3d22c9c6d81b" />
+
+<img width="1437" height="772" alt="Captura de tela 2026-12-08 104207" src="https://github.com/user-attachments/assets/11035dd9-b855-48d2-adf6-6f4c622aec08" />
+
+<img width="1424" height="741" alt="Captura de tela 2026-12-08 135206" src="https://github.com/user-attachments/assets/357e40ca-c6b0-46bd-9367-4f746139e4ce" />
+
+<hr></hr>
 
 Imagens do Navegador
 
