@@ -14,7 +14,7 @@
 
 <hr></hr>
 
-Imagens do Navegador
+<h1><strong>Imagens do Navegador:</strong></h1>
 
 <img width="1890" height="861" alt="Captura de tela 2026-12-09 092550" src="https://github.com/user-attachments/assets/41137943-3395-4b30-90db-fabacd27f2c2" />
 
