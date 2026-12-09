@@ -14,10 +14,14 @@
 
 <hr></hr>
 
-<h1><strong>Imagens do Navegador:</strong></h1>
-
-<img width="1890" height="861" alt="Captura de tela 2026-12-09 092550" src="https://github.com/user-attachments/assets/41137943-3395-4b30-90db-fabacd27f2c2" />
+<h1><strong>Imagem do Navegador(tela login):</strong></h1>
 
 <img width="1916" height="886" alt="Captura de tela 2026-12-09 092619" src="https://github.com/user-attachments/assets/f48ea32f-11b7-4f7a-98df-b8090482115b" />
 
-Imagens
+<h1><strong>Imagens do Bando de Dados:</strong></h1>
+
+<img width="1515" height="730" alt="Captura de tela 2026-12-09 092645" src="https://github.com/user-attachments/assets/7fee04f8-a765-4fd9-bf6d-061f79651edf" />
+
+<img width="1519" height="637" alt="Captura de tela 2026-12-09 092703" src="https://github.com/user-attachments/assets/e15bd1c8-7a2c-47cc-813b-54fcf3b7cfa6" />
+
+
