@@ -1,4 +1,4 @@
-Imagens das Requisições:
+<h1><strong>Imagens das Requisições:</strong></h1>
 
 <img width="1406" height="748" alt="Captura de tela 2026-12-08 103615" src="https://github.com/user-attachments/assets/d71664cf-1d1f-43c7-b4e1-eafcc2097124" />
 
